@@ -1,0 +1,102 @@
+.dashboard_page{
+    width: 100%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard_page h1{
+    width: 100%;
+}
+
+.section_cards_tickets{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;   
+}
+
+.section_cards_tickets strong{
+    width: 95%;
+    font-weight: bold;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid black;
+}
+
+.card_ticket{
+  box-shadow: 2px 2px 5px gray;
+  width: 160px;
+  height: 100px;
+  border-radius: 8px;
+  padding: 15px 10px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card_ticket_title{
+  font-weight: 500;
+}
+
+.section_recent_tickets{
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid black;
+    width: 95%;
+    max-width: 790px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.section_recent_tickets strong{
+    width: 100%;
+}
+
+.card_recent_ticket{
+    border-bottom: 1px solid var(--primary);
+    padding-bottom: 20px;
+    width: 100%;
+    max-width: 600px;
+    padding: 5px;
+    box-shadow: 2px 2px 10px gray; 
+}
+
+.card_recent_ticket_row{
+    display: flex;
+    align-items: start;
+    gap: 5px;
+}
+
+.card_recent_ticket_row span{
+    overflow-wrap: anywhere;
+}
+
+.card_recent_ticket_row p{
+    font-weight: bold;
+}
+
+.card_recent_ticket button{
+    cursor: pointer;
+    padding: 3px 30px;
+    background-color: var(--btn_success);
+    outline: none;
+    border: 1px solid;
+    border-radius: 8px;
+    opacity: .8;
+    margin-top: 10px;
+    transition: all .3 ease;
+}
+
+.card_recent_ticket button:hover{
+    opacity: 1;
+}
+
+

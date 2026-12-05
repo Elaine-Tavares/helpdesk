@@ -1,0 +1,70 @@
+.novo_chamado_page{
+    width: 100%;
+    padding: 15px;
+}
+
+.section_novo_chamado{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;  
+}
+
+.section_novo_chamado h1{
+    width: 100%;
+    padding-bottom: 30px;
+    border-bottom: 1px solid black;
+}
+
+.form_novo_chamado{
+    margin-top: 30px;
+    width: 90%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;  
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 2px 2px 10px gray;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.form_row input,
+.form_row textarea{
+    width: 100%;
+    padding: 5px;
+    outline: none;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+.form_row input:focus,
+.form_row textarea:focus{
+    border: 1px solid green;
+}
+
+
+.form_row textarea::placeholder{
+   font-size: 15px;
+}
+
+.form_novo_chamado button{
+    cursor: pointer;
+    padding: 3px 30px;
+    background-color: var(--btn_success);
+    outline: none;
+    border: 1px solid;
+    border-radius: 8px;
+    opacity: .8;
+    width: 250px;
+    margin: 0 auto;
+    margin-top: 10px;
+    transition: all .3 ease;
+}
+
+.form_novo_chamado button:hover{
+    opacity: 1;
+}
+
+

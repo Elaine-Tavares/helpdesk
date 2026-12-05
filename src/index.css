@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    -webkit-tap-highlight-color: transparent;   
+}
+
+:root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --text: #182230;
+  --muted: #667085;
+  --border: #e7eaf0;
+  --surface: #ffffff;
+  --background: #f7f8fc;
+  --btn_success: rgba(0, 128, 0, 0.623);
+}
+
+body{
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  background-color: var(--bg);
+  color: var(--text);     
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*Base Mobile: 320–400px*/
+h1 { 
+    font-size: 1.8rem; 
+    text-align: center;
+    }
+h2 { font-size: 1.6rem; }
+p  { font-size: 1rem; }
+
+.container{
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 0rem;  
+}
+
+
+/* Tablets */
+@media (min-width: 600px) {
+    h1 { font-size: 2.4rem; }
+    h2 { font-size: 1.8rem; }
+    p  { font-size: 1.05rem; } 
+}
+
+
+/* Laptops pequenos */
+@media (min-width: 850px) {
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.2rem; }
+    p  { font-size: 1.1rem; }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+    h1 { font-size: 3.4rem; }
+    h2 { font-size: 2.4rem; }
+    p  { font-size: 1.15rem; }
+}
+
